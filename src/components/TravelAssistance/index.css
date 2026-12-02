@@ -1,0 +1,14 @@
+.assistance-card {
+  padding-bottom: 43px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 23px;
+}
+
+.checkbox-label {
+  margin: 0;
+}

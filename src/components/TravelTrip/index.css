@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+.travel-trip-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 29px;
+  background-color: #f1f5f9;
+  font-family: 'Roboto', sans-serif;
+}
+
+.travel-trip-card {
+  display: flex;
+  width: 932px;
+  min-height: 587px;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.travel-trip-sidebar {
+  display: flex;
+  flex-direction: column;
+  width: 241px;
+  flex-shrink: 0;
+  padding: 29px 43px;
+}
+
+.travel-trip-title {
+  margin: 0;
+  font-size: 22px;
+  color: #334155;
+}
+
+.travel-trip-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  align-items: center;
+  padding-top: 94px;
+  background-color: #304766;
+}
+
+.travel-trip-step-title {
+  margin: 0;
+  font-size: 22px;
+  color: #f1f5f9;
+}
+
+.step-description {
+  margin: 17px 0 32px;
+  font-size: 14px;
+  color: #f1f5f9;
+}
+
+.step-card {
+  display: flex;
+  flex-direction: column;
+  width: 403px;
+  padding: 45px 43px 31px;
+  border-radius: 14px;
+  background-color: #ffffff;
+}
+
+.input-label {
+  margin-bottom: 4px;
+  font-size: 13px;
+  color: #334155;
+}
+
+.input-field {
+  height: 34px;
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  color: #1e293b;
+}
+
+.error-message {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #ff0b37;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 6px;
+}
+
+.primary-button {
+  height: 29px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2563eb;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 991px) {
+  .travel-trip-page {
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  .travel-trip-card {
+    flex-direction: column;
+    width: 100%;
+    min-height: auto;
+  }
+
+  .travel-trip-sidebar {
+    width: 100%;
+    padding: 20px 8px;
+  }
+
+  .travel-trip-title {
+    text-align: center;
+  }
+
+  .travel-trip-content {
+    padding: 32px 12px;
+  }
+
+  .travel-trip-step-title,
+  .step-description {
+    text-align: center;
+  }
+
+  .step-card {
+    width: 100%;
+    max-width: 403px;
+    padding: 28px 24px;
+  }
+}

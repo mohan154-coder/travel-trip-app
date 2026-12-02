@@ -1,0 +1,23 @@
+.confirmed-card {
+  align-items: center;
+  margin-top: 68px;
+  padding-top: 47px;
+  padding-bottom: 43px;
+}
+
+.success-image {
+  width: 49px;
+  height: 49px;
+}
+
+.confirmed-title {
+  margin: 18px 0 4px;
+  font-size: 22px;
+  color: #334155;
+}
+
+.confirmed-text {
+  margin: 0 0 29px;
+  font-size: 13px;
+  color: #475569;
+}
